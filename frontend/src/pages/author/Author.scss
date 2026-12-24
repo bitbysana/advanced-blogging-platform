@@ -1,0 +1,30 @@
+.author {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+
+  > div {
+    flex: 1 1 14rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+
+  p {
+    color: var(--muted);
+  }
+
+  &__bio {
+    margin-top: 0.5rem;
+
+    .author & {
+      color: var(--text);
+    }
+  }
+}
