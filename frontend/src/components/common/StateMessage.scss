@@ -1,0 +1,28 @@
+.state-message {
+  display: grid;
+  justify-items: center;
+  gap: 0.625rem;
+  padding: 3rem 1.5rem;
+  text-align: center;
+
+  > svg {
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-bottom: 0.5rem;
+    color: var(--muted);
+    stroke-width: 1.5;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  p {
+    max-width: 26rem;
+    color: var(--muted);
+  }
+
+  .button {
+    margin-top: 0.75rem;
+  }
+}

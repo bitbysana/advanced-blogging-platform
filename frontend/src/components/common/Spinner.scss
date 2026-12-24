@@ -1,0 +1,28 @@
+.spinner {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 0.1875rem solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spin 800ms linear infinite;
+}
+
+.loading {
+  display: grid;
+  place-items: center;
+  min-height: 12rem;
+  color: var(--accent);
+
+  .spinner {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-width: 0.25rem;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}

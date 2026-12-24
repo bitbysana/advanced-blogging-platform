@@ -1,0 +1,31 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+
+  button {
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    border: 0;
+    border-radius: 50%;
+    background: var(--surface);
+
+    &:hover:not(:disabled) {
+      background: var(--fill-strong);
+    }
+
+    &:disabled {
+      opacity: 0.4;
+    }
+  }
+
+  span {
+    min-width: 7rem;
+    font-weight: 600;
+    text-align: center;
+  }
+}

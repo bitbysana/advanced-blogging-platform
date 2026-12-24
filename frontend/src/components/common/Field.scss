@@ -1,0 +1,48 @@
+.field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.375rem;
+
+  label {
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    min-height: 3.25rem;
+    padding: 0.8125rem 1.125rem;
+    border: 2px solid transparent;
+    border-radius: 1.125rem;
+    background: var(--fill);
+    transition: border-color 160ms;
+
+    &:focus {
+      border-color: var(--accent);
+      outline: none;
+    }
+  }
+
+  textarea {
+    min-height: 6.5rem;
+    resize: vertical;
+  }
+
+  p {
+    font-size: 0.875rem;
+    color: var(--muted);
+  }
+
+  &--error {
+    input,
+    textarea {
+      border-color: var(--danger);
+    }
+
+    p {
+      font-weight: 500;
+      color: var(--danger);
+    }
+  }
+}

@@ -1,0 +1,48 @@
+.avatar {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: min(2.5rem, 56px);
+  height: min(2.5rem, 56px);
+  border-radius: 38%;
+  object-fit: cover;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #fff;
+
+  &--small {
+    width: 1.75rem;
+    height: 1.75rem;
+    font-size: 0.6875rem;
+  }
+
+  &--large {
+    width: 5.5rem;
+    height: 5.5rem;
+    font-size: 1.75rem;
+  }
+
+  &--tone-0 {
+    background: #8e1b57;
+  }
+
+  &--tone-1 {
+    background: #1f4e8c;
+  }
+
+  &--tone-2 {
+    background: #1d5c4f;
+  }
+
+  &--tone-3 {
+    background: #a63f17;
+  }
+
+  &--tone-4 {
+    background: #4a35a0;
+  }
+
+  &--tone-5 {
+    background: #4b4f5c;
+  }
+}

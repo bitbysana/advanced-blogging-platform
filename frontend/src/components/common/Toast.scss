@@ -1,0 +1,39 @@
+.toast-area {
+  position: fixed;
+  inset: auto 1.5rem calc(var(--bottom-space) + 1rem);
+  z-index: 60;
+  display: grid;
+  justify-items: center;
+  pointer-events: none;
+}
+
+.toast {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 1.5rem;
+  background: var(--inverse);
+  color: var(--on-inverse);
+  font-size: 0.9375rem;
+  box-shadow: var(--shadow);
+  pointer-events: auto;
+  animation: toast-in 280ms var(--ease);
+
+  button {
+    flex: none;
+    min-height: 2rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    font-weight: 700;
+    color: var(--inverse-accent);
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+}

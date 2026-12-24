@@ -1,0 +1,53 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  padding: 0.625rem min(1.5rem, 6vw);
+  border: 0;
+  border-radius: 1.5rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  transition:
+    transform 160ms var(--ease),
+    background-color 160ms;
+
+  svg {
+    flex: none;
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  &:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+  }
+
+  &--primary {
+    background: var(--accent);
+    color: var(--on-accent);
+
+    &:hover:not(:disabled) {
+      background: var(--accent-strong);
+    }
+  }
+
+  &--neutral {
+    background: var(--fill);
+    color: var(--text);
+
+    &:hover:not(:disabled) {
+      background: var(--fill-strong);
+    }
+  }
+
+  &--danger {
+    background: var(--danger);
+    color: var(--on-danger);
+  }
+}

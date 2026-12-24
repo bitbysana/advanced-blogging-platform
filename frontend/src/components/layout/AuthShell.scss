@@ -1,0 +1,84 @@
+.auth {
+  display: grid;
+  min-height: 100dvh;
+
+  &__art {
+    display: none;
+    margin: 1.25rem 0 1.25rem 1.25rem;
+    border-radius: 2.25rem;
+    background: url("/pattern.svg") center / cover;
+  }
+
+  &__panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2rem;
+    width: min(100%, 32rem);
+    margin-inline: auto;
+    padding: 3rem var(--page-margin)
+      max(var(--page-margin), env(safe-area-inset-bottom));
+
+    header {
+      padding-inline: 0.75rem;
+    }
+
+    header img {
+      width: 3.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+    }
+
+    header p {
+      margin-top: 0.5rem;
+      color: var(--muted);
+    }
+  }
+
+  &__form form {
+    display: grid;
+    gap: 1.125rem;
+  }
+
+  &__names {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+    gap: 1.125rem;
+  }
+
+  &__switch {
+    text-align: center;
+    color: var(--muted);
+
+    a {
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: underline;
+    }
+  }
+
+  @media (min-width: 60rem) {
+    grid-template-columns: 1fr 1fr;
+
+    &__art {
+      display: block;
+    }
+
+    &__panel {
+      justify-content: center;
+    }
+  }
+}
+
+.form-error {
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  background: var(--accent-soft);
+  font-weight: 500;
+}

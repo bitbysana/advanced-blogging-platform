@@ -1,0 +1,84 @@
+.sheet {
+  width: min(100% - 1.5rem, 27rem);
+  max-width: none;
+  max-height: calc(100dvh - 3rem);
+  margin: auto auto calc(0.75rem + env(safe-area-inset-bottom));
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-block);
+  background: var(--surface);
+  color: var(--text);
+  overflow-y: auto;
+  animation: sheet-in 320ms var(--ease);
+
+  &::backdrop {
+    background: rgb(0 0 0 / 45%);
+    animation: fade-in 200ms;
+  }
+
+  &__body {
+    display: grid;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    overflow-wrap: anywhere;
+  }
+
+  p {
+    color: var(--muted);
+  }
+
+  @media (min-width: 45rem) {
+    margin-block: auto;
+  }
+}
+
+.sheet-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: 0.75rem;
+}
+
+.sheet-menu {
+  display: grid;
+  margin-inline: -0.75rem;
+
+  button,
+  a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 3.25rem;
+    padding: 0.625rem 0.75rem;
+    border: 0;
+    border-radius: 1rem;
+    background: none;
+    font-weight: 500;
+    text-align: left;
+
+    &:hover {
+      background: var(--fill);
+    }
+  }
+
+  svg {
+    flex: none;
+    color: var(--muted);
+  }
+}
+
+@keyframes sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(3rem);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
