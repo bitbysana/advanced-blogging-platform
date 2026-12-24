@@ -1,0 +1,40 @@
+.post-grid {
+  display: grid;
+  gap: 0.75rem;
+  transition: opacity 200ms;
+
+  &--busy {
+    opacity: 0.55;
+  }
+
+  @media (min-width: 45rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+
+    .post-card--featured {
+      grid-column: span 2;
+    }
+  }
+
+  @media (min-width: 75rem) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    .post-card--featured {
+      grid-row: span 2;
+    }
+  }
+}
+
+[data-large-text="true"] .post-grid {
+  @media (min-width: 45rem) {
+    grid-template-columns: minmax(0, 1fr);
+
+    .post-card--featured {
+      grid-area: auto;
+    }
+  }
+
+  @media (min-width: 75rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,24 @@
+.post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.125rem 0.75rem;
+  font-size: 0.8125rem;
+  color: var(--muted);
+
+  &__counts {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+
+    svg {
+      width: 0.9375rem;
+      height: 0.9375rem;
+    }
+
+    svg + span + span + svg {
+      margin-left: 0.5rem;
+    }
+  }
+}
