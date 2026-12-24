@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice">
+  <path fill="#f7b2a7" d="M0 0h101v101h-101z" />
+  <path fill="#fbe3c8" d="M100 0v100a100 100 0 0 1-100-100z" />
+  <path fill="#8e1b57" d="M0 100h101v101h-101z" />
+  <path fill="#f7b2a7" d="M100 100v100a100 100 0 0 1-100-100z" />
+  <path fill="#3a0f2e" d="M0 200h101v101h-101z" />
+  <path fill="#f7b2a7" d="M0 200h100a100 100 0 0 1-100 100z" />
+  <path fill="#fbe3c8" d="M0 300h101v101h-101z" />
+  <path fill="#3a0f2e" d="M0 400v-100a100 100 0 0 1 100 100z" />
+  <path fill="#f7b2a7" d="M0 400h101v101h-101z" />
+  <path fill="#8e1b57" d="M0 400h100a100 100 0 0 1-100 100z" />
+  <path fill="#3a0f2e" d="M0 500h101v101h-101z" />
+  <path fill="#fbe3c8" d="M100 500v100a100 100 0 0 1-100-100z" />
+  <path fill="#fbe3c8" d="M0 600h101v101h-101z" />
+  <path fill="#3a0f2e" d="M100 700h-100a100 100 0 0 1 100-100z" />
+  <path fill="#f7b2a7" d="M0 700h101v101h-101z" />
+  <path fill="#8e1b57" d="M100 800h-100a100 100 0 0 1 100-100z" />
+  <path fill="#f7b2a7" d="M100 0h101v101h-101z" />
+  <path fill="#3a0f2e" d="M100 100v-100a100 100 0 0 1 100 100z" />
+  <path fill="#e0557f" d="M100 100h101v101h-101z" />
+  <path fill="#f7b2a7" d="M100 100h100a100 100 0 0 1-100 100z" />
+  <path fill="#e0557f" d="M100 200h101v101h-101z" />
+  <path fill="#fbe3c8" d="M200 300h-100a100 100 0 0 1 100-100z" />
+  <path fill="#3a0f2e" d="M100 300h101v101h-101z" />
+  <path fill="#fbe3c8" d="M100 300h100a100 100 0 0 1-100 100z" />
+  <path fill="#f7b2a7" d="M100 400h101v101h-101z" />
+  <path fill="#3a0f2e" d="M100 500v-100a100 100 0 0 1 100 100z" />
+  <path fill="#3a0f2e" d="M100 500h101v101h-101z" />
+  <path fill="#fbe3c8" d="M100 500h100a100 100 0 0 1-100 100z" />
+  <path fill="#8e1b57" d="M100 600h101v101h-101z" />
+  <path fill="#fbe3c8" d="M100 600h100a100 100 0 0 1-100 100z" />
+  <path fill="#f7b2a7" d="M100 700h101v101h-101z" />
+  <path fill="#fbe3c8" d="M100 800v-100a100 100 0 0 1 100 100z" />
+  <path fill="#f7b2a7" d="M200 0h101v101h-101z" />
+  <path fill="#3a0f2e" d="M300 0v100a100 100 0 0 1-100-100z" />
+  <path fill="#e0557f" d="M200 100h101v101h-101z" />
+  <circle fill="#fbe3c8" cx="250" cy="150" r="30" />
+  <path fill="#e0557f" d="M200 200h101v101h-101z" />
+  <path fill="#3a0f2e" d="M200 200h100a100 100 0 0 1-100 100z" />
+  <path fill="#8e1b57" d="M200 300h101v101h-101z" />
+  <path fill="#fbe3c8" d="M200 300h100a100 100 0 0 1-100 100z" />
+  <path fill="#3a0f2e" d="M200 400h101v101h-101z" />
+  <path fill="#f7b2a7" d="M300 400v100a100 100 0 0 1-100-100z" />
+  <path fill="#fbe3c8" d="M200 500h101v101h-101z" />
+  <path fill="#8e1b57" d="M300 500v100a100 100 0 0 1-100-100z" />
+  <path fill="#8e1b57" d="M200 600h101v101h-101z" />
+  <path fill="#f7b2a7" d="M200 600h100a100 100 0 0 1-100 100z" />
+  <path fill="#f7b2a7" d="M200 700h101v101h-101z" />
+  <path fill="#fbe3c8" d="M200 700h100a100 100 0 0 1-100 100z" />
+  <path fill="#e0557f" d="M300 0h101v101h-101z" />
+  <path fill="#fbe3c8" d="M300 0h100a100 100 0 0 1-100 100z" />
+  <path fill="#8e1b57" d="M300 100h101v101h-101z" />
+  <path fill="#fbe3c8" d="M300 100h100a100 100 0 0 1-100 100z" />
+  <path fill="#3a0f2e" d="M300 200h101v101h-101z" />
+  <path fill="#8e1b57" d="M400 300h-100a100 100 0 0 1 100-100z" />
+  <path fill="#3a0f2e" d="M300 300h101v101h-101z" />
+  <path fill="#e0557f" d="M300 400v-100a100 100 0 0 1 100 100z" />
+  <path fill="#3a0f2e" d="M300 400h101v101h-101z" />
+  <circle fill="#fbe3c8" cx="350" cy="450" r="30" />
+  <path fill="#fbe3c8" d="M300 500h101v101h-101z" />
+  <circle fill="#8e1b57" cx="350" cy="550" r="30" />
+  <path fill="#e0557f" d="M300 600h101v101h-101z" />
+  <path fill="#fbe3c8" d="M400 600v100a100 100 0 0 1-100-100z" />
+  <path fill="#fbe3c8" d="M300 700h101v101h-101z" />
+  <path fill="#f7b2a7" d="M400 700v100a100 100 0 0 1-100-100z" />
+  <path fill="#f7b2a7" d="M400 0h101v101h-101z" />
+  <path fill="#8e1b57" d="M500 100h-100a100 100 0 0 1 100-100z" />
+  <path fill="#8e1b57" d="M400 100h101v101h-101z" />
+  <path fill="#fbe3c8" d="M500 100v100a100 100 0 0 1-100-100z" />
+  <path fill="#fbe3c8" d="M400 200h101v101h-101z" />
+  <path fill="#8e1b57" d="M400 300v-100a100 100 0 0 1 100 100z" />
+  <path fill="#f7b2a7" d="M400 300h101v101h-101z" />
+  <path fill="#3a0f2e" d="M400 300h100a100 100 0 0 1-100 100z" />
+  <path fill="#3a0f2e" d="M400 400h101v101h-101z" />
+  <path fill="#fbe3c8" d="M500 500h-100a100 100 0 0 1 100-100z" />
+  <path fill="#8e1b57" d="M400 500h101v101h-101z" />
+  <path fill="#f7b2a7" d="M400 600v-100a100 100 0 0 1 100 100z" />
+  <path fill="#e0557f" d="M400 600h101v101h-101z" />
+  <path fill="#8e1b57" d="M400 600h100a100 100 0 0 1-100 100z" />
+  <path fill="#8e1b57" d="M400 700h101v101h-101z" />
+  <path fill="#fbe3c8" d="M400 700h100a100 100 0 0 1-100 100z" />
+  <path fill="#e0557f" d="M500 0h101v101h-101z" />
+  <path fill="#8e1b57" d="M600 0v100a100 100 0 0 1-100-100z" />
+  <path fill="#3a0f2e" d="M500 100h101v101h-101z" />
+  <path fill="#fbe3c8" d="M500 200v-100a100 100 0 0 1 100 100z" />
+  <path fill="#8e1b57" d="M500 200h101v101h-101z" />
+  <circle fill="#3a0f2e" cx="550" cy="250" r="30" />
+  <path fill="#e0557f" d="M500 300h101v101h-101z" />
+  <path fill="#fbe3c8" d="M600 300v100a100 100 0 0 1-100-100z" />
+  <path fill="#3a0f2e" d="M500 400h101v101h-101z" />
+  <circle fill="#e0557f" cx="550" cy="450" r="30" />
+  <path fill="#f7b2a7" d="M500 500h101v101h-101z" />
+  <path fill="#e0557f" d="M600 500v100a100 100 0 0 1-100-100z" />
+  <path fill="#fbe3c8" d="M500 600h101v101h-101z" />
+  <path fill="#3a0f2e" d="M500 700v-100a100 100 0 0 1 100 100z" />
+  <path fill="#e0557f" d="M500 700h101v101h-101z" />
+  <path fill="#fbe3c8" d="M500 700h100a100 100 0 0 1-100 100z" />
+</svg>
