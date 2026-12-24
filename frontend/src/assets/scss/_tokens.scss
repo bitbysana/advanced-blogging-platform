@@ -1,0 +1,86 @@
+:root {
+  --background: #f1f2f5;
+  --surface: #ffffff;
+  --raised: #ffffff;
+  --fill: #f0f1f4;
+  --fill-strong: #e2e4e9;
+  --line: #dfe1e7;
+  --text: #15171c;
+  --muted: #5c626e;
+
+  --accent: #b3124f;
+  --accent-strong: #930c3f;
+  --accent-soft: #fce7ee;
+  --on-accent: #ffffff;
+
+  --danger: #bd2119;
+  --on-danger: #ffffff;
+  --success: #0a7344;
+  --warning: #c77700;
+
+  --inverse: #23262d;
+  --on-inverse: #ffffff;
+  --inverse-accent: #ff9dbb;
+
+  --radius-block: 1.625rem;
+  --shadow: 0 6px 24px rgb(20 23 30 / 18%);
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+
+  --page-margin: min(0.75rem, 16px);
+  --block-padding: min(1.5rem, 7.2vw);
+  --bottom-space: calc(64px + env(safe-area-inset-bottom));
+
+  --font-ui: "Onest Variable", system-ui, sans-serif;
+  --font-reading: "Literata Variable", Georgia, serif;
+
+  color-scheme: light;
+  font-size: calc(100% * var(--text-scale, 1));
+
+  @media (min-width: 45rem) {
+    --page-margin: min(1.5rem, 32px);
+    --block-padding: 1.5rem;
+  }
+
+  @media (min-width: 60rem) {
+    --bottom-space: 1rem;
+  }
+}
+
+body:has(.editor) {
+  --bottom-space: 8rem;
+}
+
+body:has(.action-bar) {
+  @media (min-width: 60rem) {
+    --bottom-space: 5rem;
+  }
+}
+
+:root[data-theme="dark"] {
+  --background: #000000;
+  --surface: #17181c;
+  --raised: #2b2d34;
+  --fill: #24262c;
+  --fill-strong: #33363e;
+  --line: #26282e;
+  --text: #f2f3f6;
+  --muted: #a3a8b4;
+
+  --accent: #ff8bae;
+  --accent-strong: #ffa9c3;
+  --accent-soft: #3c1524;
+  --on-accent: #43001c;
+
+  --danger: #ff8d83;
+  --on-danger: #470300;
+  --success: #5ad69b;
+  --warning: #ffb950;
+
+  --inverse: #e9ebf0;
+  --on-inverse: #17181c;
+  --inverse-accent: #b3124f;
+
+  --shadow: 0 6px 24px rgb(0 0 0 / 60%);
+
+  color-scheme: dark;
+}
